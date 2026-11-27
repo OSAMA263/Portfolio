@@ -1,16 +1,48 @@
-# live Demo: 
-https://osama263.github.io/Portfolio/
 
+# osama khaled — portfolio
 
-<!--<img  width="40px" src="https://static.wikia.nocookie.net/nicos-nextbots-fanmade/images/d/da/HappyCat.gif/revision/latest/scale-to-width/360?cb=20230618025557"/>-->
+my personal corner of the web.
 
-reactjs-charakui-tailwind-swiper-framermotion-formik&yup
+this is where i showcase the projects ive built, the things ive learned, and the skills ive been working on as a front-end developer.
 
-# React + Vite
+**[live demo](https://osama263.github.io/Portfolio/)**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## tech stack
 
-Currently, two official plugins are available:
+- react
+- javascript
+- vite
+- tailwind css
+- chakra ui
+- framer motion
+- swiper
+- formik & yup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## what's inside
+
+- **about me** — a little introduction.
+- **skills** — technologies and tools i work with.
+- **projects** — a collection of my work.
+- **contact** — ways to reach me.
+
+## getting started
+
+to run the project locally:
+
+```bash
+git clone https://github.com/OSAMA263/Portfolio.git
+
+cd Portfolio
+
+npm install
+
+npm run dev
+```
+
+## feedback
+
+if you have any suggestions or just want to connect, feel free to reach out through the contact section on my portfolio.
+
+---
+
+built by [osama khaled](https://github.com/OSAMA263)
